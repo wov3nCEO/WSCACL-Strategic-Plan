@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WSCACL Strategic Planning Process Map</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2c5282;
+        }
+        
+        .header h1 {
+            color: #2c5282;
+            font-size: 2.2em;
+            margin: 0;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #4a5568;
+            font-size: 1.1em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+
+        
+        .phases-container {
+            margin-top: 50px;
+        }
+        
+        .phase {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            margin: 20px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .phase:hover {
+            transform: translateY(-5px);
+        }
+        
+        .phase-header {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .phase-title {
+            font-size: 1.4em;
+            font-weight: 700;
+        }
+        
+        .phase-duration {
+            background: rgba(255,255,255,0.3);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        
+        .phase-content {
+            background: white;
+            padding: 25px;
+        }
+        
+        .phase-description {
+            color: #4a5568;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        
+        .activities {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .activity {
+            background: #f7fafc;
+            border-left: 4px solid #4299e1;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .activity-title {
+            font-weight: 600;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .activity-desc {
+            color: #4a5568;
+            font-size: 0.9em;
+        }
+        
+        .phase1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .phase2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .phase3 {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .timeline {
+            margin-top: 40px;
+            text-align: center;
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 15px;
+        }
+        
+        .timeline-title {
+            color: #2c5282;
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .timeline-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+        }
+        
+        .timeline-segment {
+            flex: 1;
+            height: 10px;
+            margin: 0 5px;
+            border-radius: 5px;
+        }
+        
+        .segment1 { background: #667eea; }
+        .segment2 { background: #f5576c; }
+        .segment3 { background: #00f2fe; }
+        
+        .commitment-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+        
+        .commitment-title {
+            color: #c53030;
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .commitment-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .commitment-number {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #c53030;
+        }
+        
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            .header h1 { font-size: 1.8em; }
+            .circle { width: 150px; height: 150px; }
+            .orbit-1 { width: 250px; height: 250px; }
+            .phase-header { flex-direction: column; gap: 10px; }
+            .activities { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>WSCACL Strategic Planning Process</h1>
+            <div class="subtitle">Building a Sustainable African Village in the Northwest</div>
+        </div>
+        
+        <div class="phases-container">
+            <div class="phase phase1">
+                <div class="phase-header">
+                    <div class="phase-title">Phase 1: Build the Foundation</div>
+                    <div class="phase-duration">3-6 Months</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-description">Strengthen organizational basics to ensure strategic planning success</div>
+                    <div class="activities">
+                        <div class="activity">
+                            <div class="activity-title">Mission Clarity</div>
+                            <div class="activity-desc">Resolve Joint Committee mission duplication and clarify organizational hierarchy</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Complete Goals</div>
+                            <div class="activity-desc">Finish incomplete objectives and establish baseline measurements</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Committee Coordination</div>
+                            <div class="activity-desc">Align committee work toward shared organizational purpose</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Quick Wins</div>
+                            <div class="activity-desc">Complete Recipe eBook, formalize UW partnership, demonstrate follow-through</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="phase phase2">
+                <div class="phase-header">
+                    <div class="phase-title">Phase 2: Strategic Planning</div>
+                    <div class="phase-duration">6 Months</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-description">Comprehensive community engagement to develop strategic direction</div>
+                    <div class="activities">
+                        <div class="activity">
+                            <div class="activity-title">Define "Sustainable African Village"</div>
+                            <div class="activity-desc">Community-driven definition of core mission concept</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Stakeholder Engagement</div>
+                            <div class="activity-desc">Multilingual listening sessions, surveys, focus groups</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Strategic Analysis</div>
+                            <div class="activity-desc">Data synthesis using community-centered methodology</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Plan Development</div>
+                            <div class="activity-desc">Co-create strategic framework with governance integration</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="phase phase3">
+                <div class="phase-header">
+                    <div class="phase-title">Phase 3: Implementation & Growth</div>
+                    <div class="phase-duration">Ongoing</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-description">Execute strategic plan with continuous monitoring and community engagement</div>
+                    <div class="activities">
+                        <div class="activity">
+                            <div class="activity-title">Action Implementation</div>
+                            <div class="activity-desc">Execute strategic priorities with clear accountability</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Progress Tracking</div>
+                            <div class="activity-desc">Monitor outcomes with community-defined success measures</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Community Reporting</div>
+                            <div class="activity-desc">Share results with stakeholders and funders</div>
+                        </div>
+                        <div class="activity">
+                            <div class="activity-title">Continuous Improvement</div>
+                            <div class="activity-desc">Adapt strategy based on outcomes and changing needs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-title">Total Process Timeline: 9-15 Months</div>
+            <div class="timeline-bar">
+                <div class="timeline-segment segment1"></div>
+                <div class="timeline-segment segment2"></div>
+                <div class="timeline-segment segment3"></div>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9em; color: #4a5568; margin-top: 10px;">
+                <span>Foundation Building</span>
+                <span>Strategic Planning</span>
+                <span>Implementation</span>
+            </div>
+        </div>
+        
+        <div class="commitment-box">
+            <div class="commitment-title">Required WSCACL Commitment</div>
+            <div class="commitment-grid">
+                <div class="commitment-item">
+                    <div class="commitment-number">10-15</div>
+                    <div>Hours/Month<br>Planning Coordinator</div>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-number">5</div>
+                    <div>Hours/Month<br>Per Board Member</div>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-number">Cultural</div>
+                    <div>Language Support<br>& Liaisons</div>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-number">Meeting</div>
+                    <div>Spaces &<br>Coordination</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
